@@ -27,7 +27,7 @@ class UserModel {
     await Future.delayed(Duration(seconds: 1));
     return true;
   }
-}```
+}
 
 View
 A camada View cuida da interface do usuário usando o framework Flutter.
