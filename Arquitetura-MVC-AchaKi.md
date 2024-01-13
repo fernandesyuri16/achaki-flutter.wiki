@@ -1,7 +1,7 @@
 **Introdução**
 Este documento descreve a arquitetura MVC (Model-View-Controller) adotada para o desenvolvimento do projeto AchaKi. A arquitetura MVC é escolhida para proporcionar uma organização clara do código, facilitando a manutenção e a compreensão do sistema.
 * Este projeto utiliza:
-> Flutter para a camada de visualização (View);
+> Flutter para a camada de visualização (View); </br>
 > PHP para a camada de controle back-end (Controller) e modelo (Model).
 
 **Visão Geral da Arquitetura**
