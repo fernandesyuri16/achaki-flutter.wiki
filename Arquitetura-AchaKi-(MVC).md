@@ -16,7 +16,7 @@ O AchaKi segue a arquitetura MVC para separação eficiente de responsabilidades
 A camada Model é responsável pelo gerenciamento de dados e lógica de negócios.
 
 ### UserModel
-`// user_model.dart
+```// user_model.dart
 class UserModel {
   String username;
   String email;
@@ -27,7 +27,7 @@ class UserModel {
     await Future.delayed(Duration(seconds: 1));
     return true;
   }
-}`
+}```
 
 View
 A camada View cuida da interface do usuário usando o framework Flutter.
