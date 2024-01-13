@@ -12,10 +12,10 @@ Este projeto utiliza:
 ## Visão Geral da Arquitetura
 O AchaKi segue a arquitetura MVC para separação eficiente de responsabilidades. A camada Model gerencia os dados e a lógica de negócios, a View lida com a interface do usuário no Flutter, e o Controller coordena a lógica e responde às interações do usuário.
 
-## Model (Modelo)
+## Model:
 A camada Model é responsável pelo gerenciamento de dados e lógica de negócios.
 
-### UserModel
+UserModel
 ```
 // user_model.dart
 class UserModel {
@@ -31,11 +31,10 @@ class UserModel {
 }
 ```
 
-View
+## View:
 A camada View cuida da interface do usuário usando o framework Flutter.
 
 EXEMPLO:
-
 LoginPage
 ```
 // login_page.dart
@@ -86,8 +85,7 @@ class LoginPage extends StatelessWidget {
   }
 }
 ```
-
-Controller (Controlador)
+## Controller:
 A camada Controller gerencia a lógica de coordenação e responde às interações do usuário.
 
 EXEMPLO:
