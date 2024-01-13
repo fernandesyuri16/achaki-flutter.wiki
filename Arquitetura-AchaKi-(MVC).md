@@ -37,7 +37,8 @@ A camada View cuida da interface do usuário usando o framework Flutter.
 EXEMPLO:
 
 LoginPage
-`// login_page.dart
+```
+// login_page.dart
 import 'package:flutter/material.dart';
 
 class LoginPage extends StatelessWidget {
@@ -76,7 +77,7 @@ class LoginPage extends StatelessWidget {
         ),
       ),
     );
-  }`
+  }
 
   void _handleLoginButtonPressed() {
     String username = _usernameController.text;
@@ -84,12 +85,13 @@ class LoginPage extends StatelessWidget {
     authController.login(username, password);
   }
 }
+```
 
 Controller (Controlador)
 A camada Controller gerencia a lógica de coordenação e responde às interações do usuário.
 
 EXEMPLO:
-
+```
 AuthController
 // auth_controller.dart
 import 'user_model.dart';
@@ -110,7 +112,7 @@ class AuthController {
     return isAuthenticated;
   }
 }
-
+```
 Comunicação entre Componentes
 A comunicação ocorre principalmente por meio de solicitações HTTP.
 
